@@ -4,6 +4,10 @@
 
 A portfolio reconstruction of a sales-call intelligence workflow: Gong → Claude → Slack → HubSpot. The business problem is incomplete or delayed CRM updates after sales calls, reducing pipeline visibility and forecast reliability. This independently written demonstration uses fictional data and does not contain employer code, customer transcripts or credentials.
 
+## Live Demo
+
+[**Launch the interactive application**](https://lhenriquereis-sales-intelligence.streamlit.app/) — free public access, no installation or sign-in required. Select a fictional call, process the transcript, review the extracted fields, approve the simulated CRM update and inspect the audit trail. Hosted on Streamlit Community Cloud; the app may need to wake up after inactivity.
+
 ## Workflow
 
 ```mermaid
